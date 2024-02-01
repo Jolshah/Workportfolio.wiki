@@ -28,7 +28,7 @@
 
 * Worked on Implementation of anomaly rules upgrade process to support anomaly rules migration from current revision to past two software version revisions
 
-* Worked on Design of supporting anomaly rules migration through import file
+* Worked on Design/Implementation for supporting anomaly rules migration through import file
 
 * Active involvement in E2E SDE life cycle phases/ PR reviewer
 
