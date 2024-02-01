@@ -1,6 +1,6 @@
-### 𝗦𝗸𝗶𝗹𝗹𝘀 : Java 11+, Spring boot Framework, Microservices, Restful Apis, IntelliJ, AWS Lambda, MongoDB, Elasticsearch, Swagger, OpenAPI, AWS s3 Apis, Kafka, GridFSTemplate, Kibana
+𝗦𝗸𝗶𝗹𝗹𝘀 : Java 11+, Spring boot Framework, Microservices, Restful Apis, IntelliJ, AWS Lambda, MongoDB, Elasticsearch, Swagger, OpenAPI, AWS s3 Apis, Kafka, GridFSTemplate, Kibana
 
-### Distributed systems engineering
+**Distributed systems engineering**
 
 * Working on cloud-native highly distributed event driven services/systems
 
