@@ -24,6 +24,8 @@
 
 * Convergence - To migrate backend cloud features (offline, integrations, systems features) to on-premise ND appliance (NDI, NDO) - VMWare-vCenter, AppDynamics, DNS, NDO -SiteGroup Unification
 
+* Worked on Automating offline analysis for offline site
+
 * Proposed Design for anomaly rules upgrade migration for current release version to support successful migrations from previous versions through automated software upgrade path
 
 * Worked on Implementation of anomaly rules upgrade process to support anomaly rules migration from current revision to past two software version revisions
