@@ -26,6 +26,19 @@
 
 * Worked on Automating offline analysis for offline site
 
+• Proposed design/architecture change for Domain Name System/Dns File to solve inconsistent DNS integration caused by missing downstream notification to recover stuck DNS pathway
+
+• Implemented solution to prevent race condition between ONLINE/OFFLINE site job analysis caused by previously running JOBS in scheduled, running, queued stage - identified/resolved potential issue with sensei notification URL having invalid filtering params
+
+• Proposed/Presented design analysis for NDO (Nexus dashboard orchestrator on NDI) Offline/Online analysis APIs for meeting unification requirement across NDI
+
+• Worked on resolving Add Site anomaly caused by incorrect site on-boarding
+ 
+• Worked on DCNM/ACI sites validations to remove site onboarding constraint for unification design
+
+• Worked on Multifile association to a site -convergence
+
+
 * Proposed Design for anomaly rules upgrade migration for current release version to support successful migrations from previous versions through automated software upgrade path
 
 * Worked on Implementation of anomaly rules upgrade process to support anomaly rules migration from current revision to past two software version revisions
