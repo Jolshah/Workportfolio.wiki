@@ -40,7 +40,7 @@
 
 * Proposed Design for anomaly rules upgrade migration for current release version to support successful migrations from previous versions through automated software upgrade path
 
-* Worked on Implementation of anomaly rules upgrade process to support anomaly rules migration from current revision to past two software version revisions
+* Worked on Implementation of anomaly rules upgrade process to support anomaly rules migration to current revision from past two software version revisions
 
 * Worked on Design/Implementation for supporting anomaly rules migration through import file
 
