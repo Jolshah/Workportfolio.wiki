@@ -44,6 +44,8 @@
 
 * Worked on Design/Implementation for supporting anomaly rules migration through import file
 
+* Implemented Multi-module microservices instrumentation for sending services logs into Splunk Enterprise.
+
 * Active involvement in E2E SDE life cycle phases/ PR reviewer
 
 * CI/CD pipeline , kubernetes/docker , Farm cluster(vND), supernova, Cntscale, cntQA, SonarCube
