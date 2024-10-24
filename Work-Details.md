@@ -1,4 +1,4 @@
-𝗦𝗸𝗶𝗹𝗹𝘀 : Java 11+, Spring boot Framework, Microservices, Restful Apis, IntelliJ, AWS Lambda, MongoDB, Elasticsearch, Swagger, OpenAPI, AWS s3 Apis, Kafka, GridFSTemplate, Kibana, Docker, Kubenetes, AWS EKS, Helm Charts, TeamCity, Node.js, Podman, Splunk, AWS (eks, vpc, cert, service accounts, cli), GCP (gke, vpc, cert, service accounts, cli), OPENSHIFT ROSA.
+𝗦𝗸𝗶𝗹𝗹𝘀 : Java 11+, Spring boot Framework, Microservices, Restful Apis, IntelliJ, AWS Lambda, MongoDB, Elasticsearch, Swagger, OpenAPI, AWS s3 Apis, Kafka, GridFSTemplate, Kibana, Docker, Kubenetes, AWS EKS, Helm Charts, TeamCity, Node.js, Podman, Splunk, AWS (eks, vpc, cert, service accounts, cli), GCP (gke, vpc, cert, service accounts, cli), OPENSHIFT ROSA, Proxy servers squid/ngix, ALB (application load balancers- aws).
 
 **Distributed systems engineering**
 
