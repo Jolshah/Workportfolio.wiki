@@ -1,4 +1,4 @@
-𝗦𝗸𝗶𝗹𝗹𝘀 : Java 11+, Spring boot Framework, Microservices, Restful Apis, IntelliJ, AWS Lambda, MongoDB, Elasticsearch, Swagger, OpenAPI, AWS s3 Apis, Kafka, GridFSTemplate, Kibana, Docker, Kubenetes, AWS EKS, Helm Charts, TeamCity, Node.js, Podman, Splunk. 
+𝗦𝗸𝗶𝗹𝗹𝘀 : Java 11+, Spring boot Framework, Microservices, Restful Apis, IntelliJ, AWS Lambda, MongoDB, Elasticsearch, Swagger, OpenAPI, AWS s3 Apis, Kafka, GridFSTemplate, Kibana, Docker, Kubenetes, AWS EKS, Helm Charts, TeamCity, Node.js, Podman, Splunk, AWS (EKS, VPC, CERT, SERVICE ACCOUNTS, CLI), GCP (GKE, VPC, CERT, SERVICE ACCOUNTS, CLI), OPENSHIFT ROSA.
 
 **Distributed systems engineering**
 
@@ -54,7 +54,7 @@
 
 * Active involvement in E2E SDE life cycle phases/ PR reviewer
 
-* CI/CD pipeline , kubernetes/docker/podman , Farm cluster(vND), supernova, Cntscale, cntQA, SonarCube, AWS EKS, GCP GKE, AWS EC2, AWS VPC, Certificate Manager, Service Accounts,  Helm Charts deployment , AWS CLI, Openshift CLI and Gcloud  CLI.
+* CI/CD pipeline , kubernetes/docker/podman , Farm cluster(vND), supernova, Cntscale, cntQA, SonarCube.
 
 
 
