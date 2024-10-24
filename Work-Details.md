@@ -46,7 +46,18 @@
 
 * Implemented Multi-module microservices instrumentation for sending services logs into Splunk Enterprise using HttpEventCollectors.
 
+* Worked on Helm Charts deployment/infrastructure for synthetic runner on AWS EKS, GCP GKS and Openshift rosa.
+
+* Worked on Helm Charts deployment/infrastucture setup for synthetic runner on AWS EKS, GCP GKS and Openshift rosa with root certificate TLS auth to configure synthetic runner for API , browser and UPTIME synthetic jobs.
+
+* Worked on Helm Charts deployment for synthetic runner on AWS EKS, GCP GKS and Openshift rosa with root certificate TLS auth to configure synthetic runner for API , browser and UPTIME synthetic jobs.
+
+* Worked on setting up proxy configuration infrastructure for setting up synth runner deployment with squid proxy server and synth runner jobs to work through proxy on GCP, Openshift AWS(ROSA) and AWS.
+
 * Active involvement in E2E SDE life cycle phases/ PR reviewer
+
+
+
 
 * CI/CD pipeline , kubernetes/docker , Farm cluster(vND), supernova, Cntscale, cntQA, SonarCube
 
