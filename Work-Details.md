@@ -50,16 +50,11 @@
 
 * Worked on Helm Charts deployment/infrastucture setup for synthetic runner on AWS EKS, GCP GKS and Openshift rosa with root certificate TLS auth to configure synthetic runner for API , browser and UPTIME synthetic jobs.
 
-* Worked on Helm Charts deployment for synthetic runner on AWS EKS, GCP GKS and Openshift rosa with root certificate TLS auth to configure synthetic runner for API , browser and UPTIME synthetic jobs.
-
-* Worked on setting up proxy configuration infrastructure for setting up synth runner deployment with squid proxy server and synth runner jobs to work through proxy on GCP, Openshift AWS(ROSA) and AWS.
+* Worked on setting up proxy configuration infrastructure for the synthetic runner with squid proxy server to allow synth runner jobs to work through proxy on GCP, Openshift AWS(ROSA) and AWS.
 
 * Active involvement in E2E SDE life cycle phases/ PR reviewer
 
-
-
-
-* CI/CD pipeline , kubernetes/docker , Farm cluster(vND), supernova, Cntscale, cntQA, SonarCube
+* CI/CD pipeline , kubernetes/docker , Farm cluster(vND), supernova, Cntscale, cntQA, SonarCube, AWS EKS, GCP GKE, AWS EC2, AWS VPC, Certificate Manager, Service Accounts. Helm Charts deployment , AWS CLI, OPENSHIFT CLI and GCLOUD CLI.
 
 
 
